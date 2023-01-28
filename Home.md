@@ -1,13 +1,13 @@
-Reflect.js is a reactive web framework for Node.js and the browser.
+Reflect.js is a reactive web framework for [Node.js](https://nodejs.org) and the browser.
 
-It's an [Express](https://expressjs.com) application for [Node.js](https://nodejs.org) which processes and serves your HTML, extending its capabilities.
+It's an [Express](https://expressjs.com) application for Node.js which processes and serves your HTML, extending its capabilities.
 
 It turns HTML into a **reactive language** for creating dynamic web apps, made of **reusable components**, that are still **fully indexable** out of the box.
 
-It is made of 5 main parts:
+It's made of 5 main parts:
 
-1. preprocessor
-2. compiler
-3. runtime
-4. server
-5. client
+1. preprocessor - enables reusability
+2. compiler - adds reactivity
+3. runtime - shared between the client and the server, allows indexability
+4. server - delivers rendered pages + state for the client
+5. client - picks up page execution from the server
