@@ -6,8 +6,8 @@ It turns HTML into a **reactive language** for creating dynamic web apps, made o
 
 It's made of 5 main parts:
 
-1. preprocessor - enables reusability
-2. compiler - adds reactivity
+1. preprocessor - supports reusability
+2. compiler - supports reactivity
 3. runtime - shared between the client and the server, supports indexability
-4. server - delivers rendered pages + state and code for the client
+4. server - delivers rendered pages + code for the client
 5. client - picks up page execution from the server
